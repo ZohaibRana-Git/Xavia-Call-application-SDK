@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-01-14T17:10:53.496Z",
+  "tests": [
+    {
+      "name": "Server Health Check",
+      "status": "passed",
+      "details": "{\"status\":\"ok\",\"message\":\"Server is running\"}"
+    },
+    {
+      "name": "Package: @webrtc-calling/server",
+      "status": "passed",
+      "details": "Version: 1.0.0"
+    },
+    {
+      "name": "Package: @webrtc-calling/web",
+      "status": "passed",
+      "details": "Version: 1.0.0"
+    },
+    {
+      "name": "Package: @webrtc-calling/mobile",
+      "status": "passed",
+      "details": "Version: 1.0.0"
+    },
+    {
+      "name": "File: test-sdk.js",
+      "status": "passed",
+      "details": "Size: 2493 bytes"
+    },
+    {
+      "name": "File: test-complete.js",
+      "status": "passed",
+      "details": "Size: 8477 bytes"
+    },
+    {
+      "name": "File: test-client.html",
+      "status": "passed",
+      "details": "Size: 13620 bytes"
+    },
+    {
+      "name": "File: test-react-app.html",
+      "status": "passed",
+      "details": "Size: 17168 bytes"
+    },
+    {
+      "name": "File: server.js",
+      "status": "passed",
+      "details": "Size: 838 bytes"
+    },
+    {
+      "name": "File: App.jsx",
+      "status": "passed",
+      "details": "Size: 457 bytes"
+    },
+    {
+      "name": "Module: express",
+      "status": "passed",
+      "details": "Module available"
+    },
+    {
+      "name": "Module: ws",
+      "status": "passed",
+      "details": "Module available"
+    },
+    {
+      "name": "SDK Import: Server",
+      "status": "passed",
+      "details": "Type: function"
+    }
+  ],
+  "summary": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0
+  }
+}
