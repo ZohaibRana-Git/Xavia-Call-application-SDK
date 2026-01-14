@@ -4,8 +4,8 @@ const path = require('path');
 
 const app = express();
 
-// Serve static files
-app.use(express.static(path.join(__dirname)));
+// Serve static files from webapplication folder
+app.use(express.static(path.join(__dirname, '../webapplication')));
 
 // WebRTC Server initialize karein
 const webrtcServer = new WebRTCServer({

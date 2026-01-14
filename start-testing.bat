@@ -8,7 +8,7 @@ echo.
 echo 🚀 Starting WebRTC Server...
 echo.
 
-start "WebRTC Server" cmd /k "node server.js"
+start "WebRTC Server" cmd /k "cd backend && node server.js"
 
 timeout /t 3 /nobreak >nul
 

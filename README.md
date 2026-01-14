@@ -12,6 +12,7 @@ start-testing.bat
 ```
 Or manually:
 ```bash
+cd backend
 node server.js
 ```
 Then open: http://localhost:4009
@@ -30,29 +31,29 @@ Then open: http://localhost:4009
 
 ---
 
-## 📁 Important Files
+## 📁 Project Structure
 
-### Testing & Demo
-- **index.html** - Main testing dashboard with full features
-- **test-direct-call.html** - 2-user video call test (RECOMMENDED for testing)
-- **App.jsx** - React component example
-
-### Server
-- **server.js** - WebRTC signaling server
-- **package.json** - Dependencies
-
-### Testing Scripts
-- **run-all-tests.js** - Complete automated test suite
-- **test-full-integration.js** - Integration tests
-- **start-testing.bat** - Quick launcher
-
-### Documentation
-- **README.md** - This file
-- **CALL-TEST-READY.md** - Video call testing guide
-- **TESTING-GUIDE.md** - Complete testing documentation
-- **SOCKET-IO-GUIDE.md** - Socket.IO implementation guide
-- **QUICK-START.md** - Quick start guide
-- **TEST-RESULTS-FINAL.md** - Test results report
+```
+├── backend/              # Node.js Backend Server
+│   ├── server.js        # WebRTC signaling server
+│   ├── package.json     # Dependencies
+│   ├── test-*.js        # Test files
+│   └── README.md        # Backend documentation
+│
+├── webapplication/      # Frontend Web Application
+│   ├── index.html       # Main testing dashboard
+│   ├── test-direct-call.html  # 2-user video call test
+│   ├── app.js           # Main application logic
+│   ├── App.jsx          # React component example
+│   ├── style.css        # Styles
+│   └── README.md        # Frontend documentation
+│
+├── SDK/                 # WebRTC SDK packages
+│   ├── webrtc-calling-server-1.0.0.tgz
+│   ├── webrtc-calling-web-1.0.0.tgz
+│   └── webrtc-calling-mobile-1.0.0.tgz
+│
+└── Documentation files (*.md)
 
 ---
 
